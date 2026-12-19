@@ -23,4 +23,4 @@ Add code here
 
 
 ## Result
-Successfully wrote To write a Python program that counts the number of lines in a text file `story.txt` that do **not** start with the alphabet `'T'`.
+Successfully wrote a Python program that counts the number of lines in a text file `story.txt` that do **not** start with the alphabet `'T'`.
