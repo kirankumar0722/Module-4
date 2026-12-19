@@ -42,4 +42,4 @@ Add Code here
 
 ## Result
 
-Successfully wrote To write a Python program that sorts a dictionary's
+Successfully wrote a Python program that sorts a dictionary's
