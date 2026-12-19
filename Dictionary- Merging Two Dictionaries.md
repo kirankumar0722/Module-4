@@ -22,5 +22,5 @@ Add code here
 
 
 ## Result
-Successfully wrote To write a Python program that merges **two dictionaries** and combines their key-value pairs.
+Successfully wrote a Python program that merges **two dictionaries** and combines their key-value pairs.
 
