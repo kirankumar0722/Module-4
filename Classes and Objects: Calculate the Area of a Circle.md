@@ -14,6 +14,13 @@ To write a Python program that calculates the **area of a circle** based on the 
 
 Add code here
 
+<img width="458" height="267" alt="Screenshot 2026-12-19 224741" src="https://github.com/user-attachments/assets/ce57de8e-6574-4dbc-892f-21ee301bdd4c" />
+
+
 ## Output
 
+<img width="552" height="75" alt="image" src="https://github.com/user-attachments/assets/8296413a-6c6e-4039-bd28-4286c126f11d" />
+
+
 ## Result
+Successfully wrote To write a Python program that calculates the **area of a circle** based on the radius provided by the user. This program uses a class named `cse` and a method `mech` to perform the calculation.
