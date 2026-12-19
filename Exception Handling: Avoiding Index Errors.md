@@ -23,4 +23,4 @@ Add code here
 
 
 ## Result
-Successfully wrote To write a Python program that handles an **IndexError** when trying to access an element beyond the available range of a list.
+Successfully wrote a Python program that handles an **IndexError** when trying to access an element beyond the available range of a list.
